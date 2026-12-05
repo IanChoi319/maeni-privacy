@@ -66,8 +66,8 @@
       MaeNi is designed to keep your plans on your device. Some optional features send
       information to Apple so Apple Maps or the App Store can provide the feature you
       requested. MaeNi does not operate an account system, advertising network, analytics
-      service, or server that stores your plans. We plan to offer optional subscription
-      feedback through a Cloudflare-hosted service, as described below.
+      service, or server that stores your plans. We plan to offer subscription
+      cancellation feedback through a Cloudflare-hosted service, as described below.
     </p>
   </header>
 
@@ -175,14 +175,23 @@
   </section>
 
   <section>
-    <h2>Optional subscription feedback</h2>
+    <h2>Subscription cancellation feedback</h2>
     <p>
-      We plan to offer an optional way to tell us why MaeNi+ did not meet your needs.
-      The feedback service is not currently deployed or configured. If it becomes
-      available, feedback will be sent only if you choose to send it; you can skip
-      feedback and manage your subscription with Apple instead. The planned service
-      is designed to receive the reason you select, any comment you choose to write,
-      a server timestamp, and a random retry identifier used to avoid duplicate
+      We plan to offer a way to tell us why MaeNi+ did not meet your needs when you
+      choose <strong>Cancel subscription</strong> in MaeNi. The feedback service is not
+      currently deployed or configured. The planned flow asks you to select a reason and
+      offers a comment field that can be left blank. When you tap
+      <strong>Send and continue</strong>, the app attempts to send your selected reason
+      and any comment before opening Apple’s subscription management. If the submission
+      cannot be confirmed, the app shows an error and lets you retry or continue to Apple
+      without a confirmed upload. A network error does not necessarily mean a submission
+      was not received. You can also manage your subscription through your Apple account.
+      Selecting a reason or sending feedback does not itself cancel your subscription;
+      Apple handles subscription changes.
+    </p>
+    <p>
+      The planned service is designed to receive the reason you select, any comment you
+      choose to write, a server timestamp, and a random retry identifier used to avoid duplicate
       submissions. The app is designed not to intentionally send your subscription
       transaction, account identifier, plans, or payment details with this feedback.
       Please do not include personal or sensitive information in your comment. We
@@ -217,8 +226,8 @@
       We do not sell your personal information or use it for targeted advertising.
       The app currently sends the information needed for the Apple Maps and App Store
       features described above.
-      If the planned feedback service becomes available, optional subscription feedback
-      would also be sent to that service only when you choose to send it. If these
+      In the planned cancellation flow, tapping <strong>Send and continue</strong>
+      would also attempt to send feedback to that service. If these
       practices or the app’s services change, we will update this policy and the
       applicable App Store privacy disclosures.
     </p>
@@ -322,7 +331,7 @@
 
   <footer>
     <p>
-      This policy describes MaeNi’s current app behavior and the planned optional
+      This policy describes MaeNi’s current app behavior and the planned cancellation
       feedback service. Apple’s own services are governed by Apple’s terms and privacy policy.
     </p>
   </footer>
